@@ -31,14 +31,14 @@ Copy the zip into your shaderpacks directory:
 ```
 .minecraft/
 └── shaderpacks/
-    └── Lost_Tape_v1.3.zip   ← here
+    └── Lost_Tape_v1.4.zip   ← here
 ```
 
 Do **not** unzip it (a plain folder also works, but the zip is the normal way).
 
 ### 4. Select in-game
 
-**Options → Video Settings → Shader Packs** → click **Lost_Tape_v1.3.zip** → **Apply**.
+**Options → Video Settings → Shader Packs** → click **Lost_Tape_v1.4.zip** → **Apply**.
 
 ### 5. Pick a preset
 

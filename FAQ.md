@@ -65,4 +65,4 @@ Low, by shader standards. There is no PBR, no SSR, no bloom chain — the heavy 
 
 ### My custom settings disappeared after updating
 
-Iris stores tweaks in a `.txt` named after the zip (`Lost_Tape_v1.3.zip.txt`). When the file name changes with a new version, settings start fresh. Back up the `.txt`, or rebuild your look from the closest preset.
+Iris stores tweaks in a `.txt` named after the zip (`Lost_Tape_v1.4.zip.txt`). When the file name changes with a new version, settings start fresh. Back up the `.txt`, or rebuild your look from the closest preset.

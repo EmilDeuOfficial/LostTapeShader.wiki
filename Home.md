@@ -18,9 +18,9 @@ This means:
 ## Quick Start
 
 1. Install [Iris](https://modrinth.com/mod/iris) (Fabric/Quilt/NeoForge) or [Oculus](https://modrinth.com/mod/oculus) (Forge)
-2. Download `Lost_Tape_v1.3.zip` from the [Releases page](https://github.com/EmilDeuOfficial/LostTapeShader/releases)
+2. Download `Lost_Tape_v1.4.zip` from the [Releases page](https://github.com/EmilDeuOfficial/LostTapeShader/releases)
 3. Drop the zip into `.minecraft/shaderpacks/`
-4. In-game: **Options → Video Settings → Shader Packs** → select **Lost_Tape_v1.3.zip**
+4. In-game: **Options → Video Settings → Shader Packs** → select **Lost_Tape_v1.4.zip**
 5. Open **Shader Pack Settings** and pick a preset — done
 
 ---
