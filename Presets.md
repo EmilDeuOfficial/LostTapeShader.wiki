@@ -39,6 +39,6 @@ Every preset sets **all** options — one click always produces a complete, cons
 
 1. Start from the preset closest to what you want
 2. Adjust options — see [Settings](Settings)
-3. Iris saves your tweaks automatically to `shaderpacks/LOST_TAPE_v1.2.zip.txt`
+3. Iris saves your tweaks automatically to `shaderpacks/Lost_Tape_v1.3.zip.txt`
 
 Back up that `.txt` to keep your custom look across reinstalls.

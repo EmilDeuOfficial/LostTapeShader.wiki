@@ -22,7 +22,7 @@ OptiFine is not required. The pack uses the classic OptiFine shader format, whic
 
 ### 2. Download LOST TAPE
 
-Download the latest `LOST_TAPE_vX.X.zip` from the [Releases page](https://github.com/EmilDeuOfficial/LostTapeShader/releases).
+Download the latest `Lost_Tape_vX.X.zip` from the [Releases page](https://github.com/EmilDeuOfficial/LostTapeShader/releases).
 
 ### 3. Place in shaderpacks folder
 
@@ -31,14 +31,14 @@ Copy the zip into your shaderpacks directory:
 ```
 .minecraft/
 └── shaderpacks/
-    └── LOST_TAPE_v1.2.zip   ← here
+    └── Lost_Tape_v1.3.zip   ← here
 ```
 
 Do **not** unzip it (a plain folder also works, but the zip is the normal way).
 
 ### 4. Select in-game
 
-**Options → Video Settings → Shader Packs** → click **LOST_TAPE_v1.2.zip** → **Apply**.
+**Options → Video Settings → Shader Packs** → click **Lost_Tape_v1.3.zip** → **Apply**.
 
 ### 5. Pick a preset
 
