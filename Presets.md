@@ -1,6 +1,6 @@
 # Presets
 
-LOST TAPE ships 13 hand-tuned presets. Select them with the profile button at the top of **Shader Pack Settings**.
+Lost Tape Shader ships 13 hand-tuned presets. Select them with the profile button at the top of **Shader Pack Settings**.
 
 Every preset sets **all** options — one click always produces a complete, consistent look with no leftovers from the previous preset.
 
