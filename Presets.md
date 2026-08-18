@@ -1,6 +1,6 @@
 # Presets
 
-Lost Tape Shader ships 13 hand-tuned presets. Select them with the profile button at the top of **Shader Pack Settings**.
+LOST TAPE ships 13 hand-tuned presets. Select them with the profile button at the top of **Shader Pack Settings**.
 
 Every preset sets **all** options — one click always produces a complete, consistent look with no leftovers from the previous preset.
 
@@ -39,6 +39,6 @@ Every preset sets **all** options — one click always produces a complete, cons
 
 1. Start from the preset closest to what you want
 2. Adjust options — see [Settings](Settings)
-3. Iris saves your tweaks automatically to `shaderpacks/Lost_Tape_v1.4.zip.txt`
+3. Iris saves your tweaks automatically to `shaderpacks/Lost_Tape_v1.5.zip.txt`
 
 Back up that `.txt` to keep your custom look across reinstalls.
