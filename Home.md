@@ -21,7 +21,7 @@ This means:
 2. Download `Lost_Tape_v1.5.zip` from the [Releases page](https://github.com/EmilDeuOfficial/LostTapeShader/releases)
 3. Drop the zip into `.minecraft/shaderpacks/`
 4. In-game: **Options → Video Settings → Shader Packs** → select **LOST_TAPE**
-5. Open **Shader Pack Settings** and pick a preset — done
+5. Open **Shader Pack Settings** and pick a preset - done
 
 ---
 

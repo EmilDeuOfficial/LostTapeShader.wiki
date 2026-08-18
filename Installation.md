@@ -16,7 +16,7 @@ OptiFine is not required. The pack uses the classic OptiFine shader format, whic
 
 ### 1. Install a shader loader
 
-**Iris (recommended):** Install [Iris](https://modrinth.com/mod/iris) together with [Sodium](https://modrinth.com/mod/sodium) — easiest via the Modrinth App or Prism Launcher.
+**Iris (recommended):** Install [Iris](https://modrinth.com/mod/iris) together with [Sodium](https://modrinth.com/mod/sodium) - easiest via the Modrinth App or Prism Launcher.
 
 **Oculus (Forge):** Install [Oculus](https://modrinth.com/mod/oculus) together with [Embeddium](https://modrinth.com/mod/embeddium).
 
@@ -48,8 +48,8 @@ Open **Shader Pack Settings** and cycle the profile button at the top. See [Pres
 
 ## Recommended game settings
 
-- Render distance **8–12 chunks** — the fog swallows everything beyond it anyway
-- Brightness on **Moody (0%)** — the shader controls darkness itself
+- Render distance **8–12 chunks** - the fog swallows everything beyond it anyway
+- Brightness on **Moody (0%)** - the shader controls darkness itself
 - Vanilla clouds are already disabled by the pack
 
 ---
@@ -60,7 +60,7 @@ Open **Shader Pack Settings** and cycle the profile button at the top. See [Pres
 2. Copy in the new zip
 3. Re-select it in the shader pack list
 
-> Note: Iris stores your customized settings in a `.txt` named after the zip. If the file name changes between versions, your tweaks reset to defaults — pick your preset again.
+> Note: Iris stores your customized settings in a `.txt` named after the zip. If the file name changes between versions, your tweaks reset to defaults - pick your preset again.
 
 ---
 

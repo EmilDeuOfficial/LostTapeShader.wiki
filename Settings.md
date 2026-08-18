@@ -12,9 +12,9 @@ All options live in **Shader Pack Settings**, grouped into five screens. Localiz
 | Fog Start Distance | 0 – 128 blocks | Clear bubble around the camera before fog begins (ignored underwater) |
 | Sky Fog | 0 – 1 | How much the sky is swallowed by haze |
 | Breathing Fog | on/off | Slow swelling and receding of the fog |
-| Darkness | 0.8 – 2.0 | Gamma curve on sky/ambient light — higher = darker world |
+| Darkness | 0.8 – 2.0 | Gamma curve on sky/ambient light - higher = darker world |
 | Night Brightness (Moonlight) | 0 – 3 | Cool ambient at night, only on sky-exposed surfaces; caves stay black |
-| Torch Brightness | 0.5 – 2.0 | Block light strength — exempt from the Darkness curve |
+| Torch Brightness | 0.5 – 2.0 | Block light strength - exempt from the Darkness curve |
 | Sky Gloom | 0 – 1 | Desaturates, darkens, and tints the sky |
 | Show Sun / Show Moon | on/off | Remove either from the sky entirely |
 | Sun & Moon Brightness | 0.1 – 1.0 | Dims the celestial textures |
@@ -35,7 +35,7 @@ All options live in **Shader Pack Settings**, grouped into five screens. Localiz
 | Light Shafts | on/off | Volumetric god rays marched through the shadow map |
 | Light Shaft Strength | 0 – 1.6 | Brightness of lit fog columns |
 | Shadow Streak Contrast | 0 – 0.7 | How much fog darkens inside shadow columns (the visible streaks) |
-| Light Shaft Quality | 8 – 32 | Raymarch samples — raise to smooth banding |
+| Light Shaft Quality | 8 – 32 | Raymarch samples - raise to smooth banding |
 | Contact Shadows (SSAO) | on/off + 0.25 – 1.0 | Soft screen-space shadows in corners, boosted around block light |
 
 ---
